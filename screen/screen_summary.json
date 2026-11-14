@@ -1,0 +1,41 @@
+{
+ "note": "Excerpt of forensic_review_rng/run_meta.json written by the rngdetect screen of this paper (not re-run here).",
+ "rngdetect_version": "0.1.0",
+ "analysed_at": "2026-11-13T16:11:44+00:00",
+ "index": {
+  "n_streams": 26489,
+  "n_seeds": 1104,
+  "stream_specs": [
+   "numpy_legacy:normal:even",
+   "numpy_legacy:normal:even:w1",
+   "numpy_legacy:normal:odd",
+   "numpy_legacy:normal:odd:w1",
+   "numpy_legacy:uniform",
+   "numpy_legacy:uniform:w1",
+   "numpy_mt19937:normal",
+   "numpy_mt19937:uniform",
+   "numpy_pcg64:normal",
+   "numpy_pcg64:uniform",
+   "python_random:normal:even",
+   "python_random:normal:even:w1",
+   "python_random:normal:normalvariate",
+   "python_random:normal:odd",
+   "python_random:normal:odd:w1",
+   "python_random:uniform",
+   "python_random:uniform:w1",
+   "r_mt:normal:even",
+   "r_mt:normal:odd",
+   "r_mt:uniform",
+   "stata_kiss32:normal:invnormal",
+   "stata_kiss32:uniform",
+   "stata_mt64:normal:invnormal",
+   "stata_mt64:uniform"
+  ],
+  "raw_length": 16000
+ },
+ "screened_file": "supplementary/41559_2025_2753_MOESM4_ESM.xlsx",
+ "sha256": "a322c81cf47e08f2718fcfd486b1887e53680a2a98cbb511f3547df5b47f406d",
+ "n_sequences_tested": 3030,
+ "n_hits_all_tiers": 5,
+ "n_findings_filed": 1
+}
