@@ -10,6 +10,10 @@
 
 Xiangzhong Luo, Ruiying Zhao, Housen Chu, Alessio Collalti, Simone Fatichi, Trevor F. Keenan, Xinchen Lu, Ngoc Nguyen, I. Colin Prentice, Wu Sun, Kailiang Yu, Liyao Yu. "Global variation in vegetation carbon use efficiency inferred from eddy covariance observations." *Nature Ecology & Evolution* 9(8), 1414–1425 (2025). DOI: [10.1038/s41559-025-02753-0](https://doi.org/10.1038/s41559-025-02753-0). Europe PMC: [PMC12328238](https://europepmc.org/article/PMC/PMC12328238).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `Fig2f_bootstrap_variable_importance.csv` is sheet `Fig.2f` of `41559_2025_2753_MOESM4_ESM.xlsx` ("Source Data Figs. 1–3"), transcribed unchanged: a `Bootstrap` index 1–1000 and five columns of 4-decimal numbers (the sheet's number format is `0.0000`).
@@ -171,7 +175,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "X. Luo, R.Z. and L.Y. are supported by the NUS Presidential Young Professorship awarded to X. Luo (no. A-0003625-03-00) and a Tier 2 Academic Research Fund from Singapore Ministry of Education (grant no. MOE-T2EP50222-0006). A.C. is supported by the National Recovery and Resilience Plan, Mission 4 Component 2 Investment 1.4—call for tender no. 3138 of 16 December 2021, rectified by decree no. 3175 of 18 December 2021 of the Italian Ministry of University and Research funded by the European Union—Next Generation EU under award number CN_00000033, concession decree no. 1034 of 17 June 2022 adopted by the Italian Ministry of University and Research, CUP B83C22002930006, project title ‘National Biodiversity Future Centre’. S.F. acknowledges the support of Singapore’s Ministry of Education under its Tier 2 Academic Research Fund (grant no. MOE-000379-00/MOE-000379-01)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
